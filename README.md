@@ -1,5 +1,7 @@
 # Phi-mixing implies interlaced rho-mixing for Markov chains
 
+Zenodo: [doi:10.5281/zenodo.23329716](https://doi.org/10.5281/zenodo.23329716) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 The paper proves that every phi-mixing Markov chain on a standard Borel space, stationary or not,
