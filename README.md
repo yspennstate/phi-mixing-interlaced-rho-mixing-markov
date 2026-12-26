@@ -15,7 +15,7 @@ examples show what is sharp: a six-state chain with `phi(1) = eps` and `rho*(1) 
 countable reset chain in which the exponential rate is exactly halved, and a two-state chain in
 which the leading coefficient two of the path estimate is attained to first order.
 
-- `main.tex`, `main.pdf` - the manuscript (18 September 2026).
+- `main.tex`, [`main.pdf`](main.pdf) - the manuscript (18 September 2026).
 - `lean/` - the finite components of the argument, stated and proved in Lean 4 against Mathlib.
 - `checks/` - the exact-arithmetic checker of the six-state identities and two adversarial
   floating-point checkers of the main inequalities on random finite chains, with saved outputs.
