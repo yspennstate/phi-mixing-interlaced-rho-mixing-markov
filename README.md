@@ -1,5 +1,7 @@
 # Phi-mixing implies interlaced rho-mixing for Markov chains
 
+Zenodo: [10.13140/rg.2.2.14986.84169](https://doi.org/10.13140/rg.2.2.14986.84169)
+
 Zenodo: [doi:10.5281/zenodo.23329716](https://doi.org/10.5281/zenodo.23329716) (all versions).
 
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
